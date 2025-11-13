@@ -1,4 +1,3 @@
-# Welcome to the videosplice-ai wiki! 
 📢 This section still needs some love but it's mostly to briefly show how the UI flow is currently organized.
 
 ## Adding Videos to the Queue / Queue Page
